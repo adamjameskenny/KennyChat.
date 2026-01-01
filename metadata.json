@@ -1,0 +1,7 @@
+{
+  "name": "KennyChat",
+  "description": "A real-time language learning app powered by Gemini Live API, providing immersive voice conversations and roleplay scenarios.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
